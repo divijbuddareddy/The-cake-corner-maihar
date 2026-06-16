@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Cake Corner Maihar</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+--cream:#FFF8F2;
+--pink:#FF6B9A;
+--chocolate:#4A2C2A;
+--gold:#D9A441;
+--white:#ffffff;
+--soft:#FFF0F5;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--cream);
+overflow-x:hidden;
+color:var(--chocolate);
+}
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:22px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.92);
+backdrop-filter:blur(20px);
+z-index:9999;
+box-shadow:0 5px 20px rgba(0,0,0,.06);
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+font-size:2rem;
+font-weight:800;
+color:var(--pink);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav ul a{
+text-decoration:none;
+color:var(--chocolate);
+font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+padding:140px 8% 80px;
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:60px;
+align-items:center;
+background:
+linear-gradient(
+135deg,
+#FFF8F2,
+#FFEAF1
+);
+}
+
+.hero-content h1{
+font-family:'Playfair Display',serif;
+font-size:6rem;
+line-height:.95;
+margin-bottom:25px;
+}
+
+.hero-content h1 span{
+color:var(--pink);
+}
+
+.hero-content p{
+font-size:1.05rem;
+line-height:2;
+margin-bottom:35px;
+max-width:650px;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.primary-btn{
+padding:18px 40px;
+background:var(--pink);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+.secondary-btn{
+padding:18px 40px;
+border:2px solid var(--pink);
+color:var(--pink);
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+.hero-image{
+position:relative;
+}
+
+.hero-image img{
+width:100%;
+height:650px;
+object-fit:cover;
+border-radius:40px;
+box-shadow:0 30px 60px rgba(0,0,0,.15);
+}
+
+.offer-badge{
+position:absolute;
+top:25px;
+right:25px;
+background:white;
+padding:18px 25px;
+border-radius:20px;
+font-weight:700;
+box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+/* SWEET SPECIALS */
+
+.sweet-specials{
+padding:120px 8%;
+background:white;
+}
+
+.section-heading{
+text-align:center;
+margin-bottom:70px;
+}
+
+.section-heading h2{
+font-family:'Playfair Display',serif;
+font-size:4.5rem;
+}
+
+.section-heading span{
+color:var(--pink);
+}
+
+.special-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.special-card{
+background:var(--soft);
+padding:25px;
+border-radius:30px;
+text-align:center;
+transition:.4s;
+}
+
+.special-card:hover{
+transform:translateY(-10px);
+}
+
+.special-card img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+margin-bottom:15px;
+}
+
+.special-card h3{
+margin-bottom:10px;
+}
+
+/* STORE INFO */
+
+.store-info{
+padding:120px 8%;
+background:
+linear-gradient(
+135deg,
+#FF6B9A,
+#D9A441
+);
+color:white;
+}
+
+.info-box{
+max-width:1000px;
+margin:auto;
+text-align:center;
+}
+
+.info-box h2{
+font-family:'Playfair Display',serif;
+font-size:4rem;
+margin-bottom:25px;
+}
+
+.info-box p{
+line-height:2;
+font-size:1.05rem;
+}
+
+@media(max-width:1000px){
+
+.hero{
+grid-template-columns:1fr;
+}
+
+.hero-content h1{
+font-size:4rem;
+}
+
+.special-grid{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🎂 The Cake Corner
+</div>
+
+<ul>
+
+<li><a href="#cakes">Cakes</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+
+Bake The
+<span>Happiness</span>
+
+</h1>
+
+<p>
+
+The Cake Corner Maihar brings together delicious cakes,
+fresh pizzas, burgers, coffee and celebration treats
+for every special moment.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#menu" class="primary-btn">
+View Menu
+</a>
+
+<a href="tel:08120205449" class="secondary-btn">
+Call Now
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=1600">
+
+<div class="offer-badge">
+
+🎉 Fresh Cakes Daily
+
+</div>
+
+</div>
+
+</section>
+
+<section class="sweet-specials">
+
+<div class="section-heading">
+
+<h2>
+
+🍰 Sweet
+<span>Specials</span>
+
+</h2>
+
+</div>
+
+<div class="special-grid">
+
+<div class="special-card">
+
+<img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=1600">
+
+<h3>Black Forest</h3>
+
+<p>Classic chocolate delight.</p>
+
+</div>
+
+<div class="special-card">
+
+<img src="https://images.pexels.com/photos/1126359/pexels-photo-1126359.jpeg?auto=compress&cs=tinysrgb&w=1600">
+
+<h3>Butterscotch</h3>
+
+<p>Creamy crunchy favorite.</p>
+
+</div>
+
+<div class="special-card">
+
+<img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg?auto=compress&cs=tinysrgb&w=1600">
+
+<h3>Pizza Corner</h3>
+
+<p>Fresh baked pizzas.</p>
+
+</div>
+
+<div class="special-card">
+
+<img src="https://images.pexels.com/photos/3026808/pexels-photo-3026808.jpeg?auto=compress&cs=tinysrgb&w=1600">
+
+<h3>Cold Coffee</h3>
+
+<p>Refreshing beverages.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="store-info">
+
+<div class="info-box">
+
+<h2>
+
+📍 Visit Us
+
+</h2>
+
+<p>
+
+Ghanta Ghar Chowk,<br>
+Maihar, Patehra,<br>
+Madhya Pradesh 485771
+
+<br><br>
+
+📞 08120205449
+
+</p>
+
+</div>
+
+</section>
+
+<!-- PART A2 STARTS HERE -->
+<section id="cakes" class="cake-studio">
+
+<div class="studio-header">
+
+<h2>
+
+🎂 Cake
+<span>Studio</span>
+
+</h2>
+
+<p>
+
+Handcrafted celebration cakes made with premium ingredients,
+fresh cream and irresistible flavors.
+
+</p>
+
+</div>
+
+<div class="cake-showcase">
+
+<div class="cake-box">
+
+<img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=1600">
+
+<div class="cake-content">
+<h3>Black Forest Cake</h3>
+<p>Rich chocolate sponge layered with whipped cream.</p>
+</div>
+
+</div>
+
+<div class="cake-box">
+
+<img src="https://images.pexels.com/photos/1126359/pexels-photo-1126359.jpeg?auto=compress&cs=tinysrgb&w=1600">
+
+<div class="cake-content">
+<h3>Butterscotch Cake</h3>
+<p>Crunchy caramel delight with creamy frosting.</p>
+</div>
+
+</div>
+
+<div class="cake-box">
+
+<img src="https://images.pexels.com/photos/140831/pexels-photo-140831.jpeg?auto=compress&cs=tinysrgb&w=1600">
+
+<div class="cake-content">
+<h3>Red Velvet Cake</h3>
+<p>Soft velvet sponge with cream cheese goodness.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="pizza-zone">
+
+<div class="pizza-left">
+
+<h2>
+
+🍕 Pizza
+<span>Zone</span>
+
+</h2>
+
+<p>
+
+Freshly baked pizzas loaded with cheese,
+corn, paneer and delicious toppings.
+
+</p>
+
+<div class="pizza-features">
+
+<div>🍕 Corn Pizza</div>
+<div>🍕 Paneer Pizza</div>
+<div>🍕 Capsicum Pizza</div>
+<div>🍕 Cheese Burst Pizza</div>
+<div>🍕 Fully Loaded Pizza</div>
+<div>🍕 Special Pizza</div>
+
+</div>
+
+</div>
+
+<div class="pizza-right">
+
+<img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg?auto=compress&cs=tinysrgb&w=1600">
+
+</div>
+
+</section>
+
+<section class="celebration-section">
+
+<div class="celebration-image">
+
+<img src="https://images.pexels.com/photos/1721934/pexels-photo-1721934.jpeg?auto=compress&cs=tinysrgb&w=1600">
+
+</div>
+
+<div class="celebration-content">
+
+<h2>
+
+🎉 Celebration
+<span>Moments</span>
+
+</h2>
+
+<p>
+
+Make birthdays, anniversaries and special occasions
+more memorable with our signature cakes and combos.
+
+</p>
+
+<div class="celebration-list">
+
+<div>🎂 Birthday Cakes</div>
+<div>🎉 Anniversary Cakes</div>
+<div>🎁 Custom Cakes</div>
+<div>🍫 Chocolate Cakes</div>
+<div>🍓 Fruit Cakes</div>
+<div>📸 Photo Cakes</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="combo-corner">
+
+<div class="combo-box">
+
+<h2>
+
+🎁 Special
+<span>Combos</span>
+
+</h2>
+
+<p>
+
+Enjoy exclusive pizza and cake combinations
+perfect for celebrations and parties.
+
+</p>
+
+<a href="tel:08120205449" class="combo-btn">
+
+Order Combo
+
+</a>
+
+</div>
+
+</section>
+
+<style>
+
+/* CAKE STUDIO */
+
+.cake-studio{
+padding:120px 8%;
+background:white;
+}
+
+.studio-header{
+text-align:center;
+margin-bottom:70px;
+}
+
+.studio-header h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+}
+
+.studio-header span{
+color:var(--pink);
+}
+
+.studio-header p{
+margin-top:20px;
+}
+
+.cake-showcase{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.cake-box{
+background:#FFF0F5;
+border-radius:30px;
+overflow:hidden;
+}
+
+.cake-box img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.cake-content{
+padding:25px;
+}
+
+/* PIZZA ZONE */
+
+.pizza-zone{
+padding:120px 8%;
+background:#FFF8F2;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+
+.pizza-left h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+margin-bottom:25px;
+}
+
+.pizza-left span{
+color:var(--pink);
+}
+
+.pizza-left p{
+line-height:2;
+margin-bottom:30px;
+}
+
+.pizza-features{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.pizza-features div{
+background:white;
+padding:18px;
+border-radius:15px;
+}
+
+.pizza-right img{
+width:100%;
+height:650px;
+object-fit:cover;
+border-radius:35px;
+}
+
+/* CELEBRATION */
+
+.celebration-section{
+padding:120px 8%;
+background:white;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+
+.celebration-image img{
+width:100%;
+height:650px;
+object-fit:cover;
+border-radius:35px;
+}
+
+.celebration-content h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+margin-bottom:25px;
+}
+
+.celebration-content span{
+color:var(--pink);
+}
+
+.celebration-content p{
+line-height:2;
+margin-bottom:30px;
+}
+
+.celebration-list{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.celebration-list div{
+background:#FFF0F5;
+padding:18px;
+border-radius:15px;
+}
+
+/* COMBO CORNER */
+
+.combo-corner{
+padding:140px 8%;
+text-align:center;
+background:
+linear-gradient(
+135deg,
+#FF6B9A,
+#D9A441
+);
+color:white;
+}
+
+.combo-box{
+max-width:900px;
+margin:auto;
+}
+
+.combo-box h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+margin-bottom:25px;
+}
+
+.combo-btn{
+display:inline-block;
+margin-top:30px;
+padding:18px 45px;
+background:white;
+color:#FF6B9A;
+text-decoration:none;
+font-weight:700;
+border-radius:50px;
+}
+
+@media(max-width:1000px){
+
+.cake-showcase,
+.pizza-zone,
+.celebration-section,
+.pizza-features,
+.celebration-list{
+grid-template-columns:1fr;
+}
+
+.studio-header h2,
+.pizza-left h2,
+.celebration-content h2,
+.combo-box h2{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+<!-- PART B STARTS HERE -->
+<section id="menu" class="menu-wall">
+
+<div class="menu-heading">
+
+<h2>
+
+🍰 Our
+<span>Sweet Menu</span>
+
+</h2>
+
+<p>
+
+Discover delicious cakes, pizzas, burgers, coffee,
+shakes and celebration specials crafted fresh every day.
+
+</p>
+
+</div>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+
+<h3>🎂 Cakes</h3>
+
+<div class="menu-item"><span>Black Forest Cake</span><span>₹450+</span></div>
+<div class="menu-item"><span>White Forest Cake</span><span>₹500+</span></div>
+<div class="menu-item"><span>Butterscotch Cake</span><span>₹500+</span></div>
+<div class="menu-item"><span>Pineapple Cake</span><span>₹450+</span></div>
+<div class="menu-item"><span>Red Velvet Cake</span><span>₹650+</span></div>
+<div class="menu-item"><span>Chocolate Cake</span><span>₹550+</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🍕 Pizza</h3>
+
+<div class="menu-item"><span>Corn Pizza</span><span>₹149</span></div>
+<div class="menu-item"><span>Paneer Pizza</span><span>₹199</span></div>
+<div class="menu-item"><span>Capsicum Pizza</span><span>₹179</span></div>
+<div class="menu-item"><span>Cheese Burst Pizza</span><span>₹249</span></div>
+<div class="menu-item"><span>Fully Loaded Pizza</span><span>₹299</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🍔 Burgers</h3>
+
+<div class="menu-item"><span>Veg Burger</span><span>₹69</span></div>
+<div class="menu-item"><span>Paneer Burger</span><span>₹119</span></div>
+<div class="menu-item"><span>Cheese Burger</span><span>₹99</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🥤 Shakes</h3>
+
+<div class="menu-item"><span>Chocolate Shake</span><span>₹129</span></div>
+<div class="menu-item"><span>Vanilla Shake</span><span>₹119</span></div>
+<div class="menu-item"><span>Strawberry Shake</span><span>₹129</span></div>
+<div class="menu-item"><span>Oreo Shake</span><span>₹149</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>☕ Coffee</h3>
+
+<div class="menu-item"><span>Cold Coffee</span><span>₹99</span></div>
+<div class="menu-item"><span>Chocolate Coffee</span><span>₹119</span></div>
+<div class="menu-item"><span>Cappuccino</span><span>₹99</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🎉 Special Combos</h3>
+
+<div class="menu-item"><span>Pizza + Cake Combo</span><span>₹499</span></div>
+<div class="menu-item"><span>Birthday Combo</span><span>₹999</span></div>
+<div class="menu-item"><span>Party Combo</span><span>₹1499</span></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="dessert-gallery">
+
+<div class="gallery-heading">
+
+<h2>
+
+📸 Dessert
+<span>Gallery</span>
+
+</h2>
+
+</div>
+
+<div class="gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80">
+
+</div>
+
+</section>
+
+<section id="contact" class="order-section">
+
+<div class="order-card">
+
+<h2>
+
+🎂 Order Your
+<span>Favorite Cake</span>
+
+</h2>
+
+<p>
+
+Ghanta Ghar Chowk,<br>
+Maihar, Patehra,<br>
+Madhya Pradesh 485771
+
+</p>
+
+<p class="phone">
+
+📞 08120205449
+
+</p>
+
+<div class="order-buttons">
+
+<a href="tel:08120205449" class="call-btn">
+
+Call Now
+
+</a>
+
+<a href="https://wa.me/918120205449" class="whatsapp-btn">
+
+WhatsApp
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>
+
+🎂 The Cake Corner Maihar
+
+</h2>
+
+<p>
+
+Fresh Cakes • Pizza • Burgers • Coffee • Shakes • Celebration Specials
+
+</p>
+
+</footer>
+
+<a href="tel:08120205449" class="floating-call">
+
+📞
+
+</a>
+
+<style>
+
+/* MENU */
+
+.menu-wall{
+padding:120px 8%;
+background:#ffffff;
+}
+
+.menu-heading{
+text-align:center;
+margin-bottom:70px;
+}
+
+.menu-heading h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+}
+
+.menu-heading span{
+color:var(--pink);
+}
+
+.menu-heading p{
+margin-top:20px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+}
+
+.menu-card{
+background:#FFF0F5;
+padding:30px;
+border-radius:25px;
+}
+
+.menu-card h3{
+margin-bottom:20px;
+color:var(--pink);
+}
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px dashed #ddd;
+}
+
+/* GALLERY */
+
+.dessert-gallery{
+padding:120px 8%;
+background:#FFF8F2;
+}
+
+.gallery-heading{
+text-align:center;
+margin-bottom:60px;
+}
+
+.gallery-heading h2{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+}
+
+.gallery-heading span{
+color:var(--pink);
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.gallery-grid img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:25px;
+}
+
+/* ORDER */
+
+.order-section{
+padding:120px 8%;
+background:white;
+}
+
+.order-card{
+max-width:900px;
+margin:auto;
+text-align:center;
+background:#FFF0F5;
+padding:70px;
+border-radius:35px;
+}
+
+.order-card h2{
+font-family:'Playfair Display',serif;
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.order-card span{
+color:var(--pink);
+}
+
+.phone{
+margin-top:20px;
+font-size:1.2rem;
+font-weight:600;
+}
+
+.order-buttons{
+margin-top:35px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.call-btn{
+padding:18px 40px;
+background:var(--pink);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+.whatsapp-btn{
+padding:18px 40px;
+background:#25D366;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+/* FOOTER */
+
+footer{
+background:#4A2C2A;
+padding:60px;
+text-align:center;
+color:white;
+}
+
+footer h2{
+font-family:'Playfair Display',serif;
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.floating-call{
+position:fixed;
+right:25px;
+bottom:25px;
+width:70px;
+height:70px;
+background:var(--pink);
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+text-decoration:none;
+font-size:28px;
+z-index:999;
+}
+
+@media(max-width:1000px){
+
+.menu-grid,
+.gallery-grid{
+grid-template-columns:1fr;
+}
+
+.menu-heading h2,
+.gallery-heading h2,
+.order-card h2{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+</body>
+</html>
